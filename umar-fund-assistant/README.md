@@ -26,8 +26,8 @@
 
 ## 📸 Как это выглядит
 <p>
-  <img src="./screenshot-agent.jpg" alt="Диалог с ассистентом" width="300">
-  <img src="./screenshot-reminders.jpg" alt="Напоминания и недельный отчёт" width="300">
+  <a href="./screenshot-agent.jpg"><img src="./screenshot-agent-phone.webp" alt="Диалог с ассистентом" width="300"></a>
+  <a href="./screenshot-reminders.jpg"><img src="./screenshot-reminders-phone.webp" alt="Напоминания и недельный отчёт" width="300"></a>
 </p>
 
 ## 📁 Файлы

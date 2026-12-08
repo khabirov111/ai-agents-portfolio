@@ -37,8 +37,8 @@ flowchart LR
 ```
 
 <p>
-  <img src="./langame-shift-week-digest/screenshot-week.png" alt="Дайджест недели" width="300">
-  <img src="./langame-monthly-digest/screenshot-month.png" alt="Ежемесячный дайджест" width="300">
+  <a href="./langame-shift-week-digest/screenshot-week.png"><img src="./langame-shift-week-digest/screenshot-week-phone.webp" alt="Дайджест недели" width="300"></a>
+  <a href="./langame-monthly-digest/screenshot-month.png"><img src="./langame-monthly-digest/screenshot-month-phone.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*

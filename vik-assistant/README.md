@@ -23,9 +23,9 @@
 
 ## 📸 Как это выглядит
 <p>
-  <img src="./screenshot-gost.jpg" alt="Ответ по тексту со ссылкой на источник" width="260">
-  <img src="./screenshot-packaging.jpg" alt="Разбор фото" width="260">
-  <img src="./screenshot-label.jpg" alt="Ответ со ссылкой на страницы документа" width="260">
+  <a href="./screenshot-gost.jpg"><img src="./screenshot-gost-phone.webp" alt="Ответ по тексту со ссылкой на источник" width="236"></a>
+  <a href="./screenshot-packaging.jpg"><img src="./screenshot-packaging-phone.webp" alt="Разбор фото" width="236"></a>
+  <a href="./screenshot-label.jpg"><img src="./screenshot-label-phone.webp" alt="Ответ со ссылкой на страницы документа" width="236"></a>
 </p>
 
 *Нормативный документ в репозиторий не включён: это материал заказчика.*

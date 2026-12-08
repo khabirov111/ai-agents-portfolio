@@ -38,7 +38,7 @@
 - **Шаблоны напоминаний** для клиентов (с адресом и оплатой).
 
 ## 📸 Как это выглядит
-<img src="./screenshot.jpg" alt="Диалог с ассистентом мастера" width="320">
+<a href="./screenshot.jpg"><img src="./screenshot-phone.webp" alt="Диалог с ассистентом мастера" width="300"></a>
 
 ## 📁 Файлы
 - `agent-workflow.json`: workflow диалогового агента.
