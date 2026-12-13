@@ -51,9 +51,9 @@ flowchart LR
 
 ---
 
-## 🧑‍💻 Работаю в связке с Claude Code и Codex
+## 🧑‍💻 Работаю в связке с Claude Code, Codex и Google Antigravity
 
-Я ставлю задачу, проектирую процесс и проверяю результат. **Claude Code и Codex** помогают быстрее писать и проверять код, отлаживать сценарии n8n и готовить тесты. Расчёты и бизнес-логику я проверяю сам на реальных данных.
+Я ставлю задачу, проектирую процесс и проверяю результат. **Claude Code и Codex** помогают писать код, отлаживать сценарии n8n и готовить тесты. **Google Antigravity** использую для дополнительной проверки решений. Расчёты и бизнес-логику я проверяю сам на реальных данных.
 
 ---
 
@@ -99,7 +99,7 @@ flowchart LR
 ## 🛠 Навыки
 
 - **Оркестрация:** n8n (Code, IF, Switch, Merge, Schedule, Webhook, Error Trigger), сабворкфлоу, обработка ошибок и ретраи
-- **AI:** Claude Code и Codex для работы с кодом, отладки и ревью; AI Agent, системные промпты и структурированный вывод, DeepSeek, OpenAI-совместимые API, Whisper, TTS, Vision
+- **AI:** Claude Code, Codex и Google Antigravity для работы с кодом, отладки и ревью; AI Agent, системные промпты и структурированный вывод, DeepSeek, OpenAI-совместимые API, Whisper, TTS, Vision
 - **RAG:** Qdrant, Embeddings, строгий RAG со ссылкой на источник
 - **Данные и парсинг:** XLSX, HTML, REST API, Apify, JavaScript
 - **Интеграции:** Telegram Bot API, Google Sheets, HTTP и вебхуки
