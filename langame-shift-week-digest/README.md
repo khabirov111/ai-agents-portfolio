@@ -3,9 +3,18 @@
 Один воркфлоу вместо двух: слушает Telegram-канал, куда Langame присылает Excel-отчёты, определяет тип файла (смена или неделя) и присылает готовый дайджест с динамикой к прошлому периоду.
 
 <p align="center">
-<a href="./screenshot-shift.png"><img src="./screenshot-shift-iphone-full-chat.webp" alt="Дайджест смены" width="300"></a>
+<a href="./shift-report-part-1.webp"><img src="./shift-report-part-1.webp" alt="Сменный отчёт: начало" width="300"></a>
 <a href="./screenshot-week.png"><img src="./screenshot-week-iphone-full-chat.webp" alt="Дайджест недели" width="300"></a>
 </p>
+
+<details>
+<summary>Продолжение отчёта</summary>
+
+<p align="center">
+  <a href="./shift-report-part-2.webp"><img src="./shift-report-part-2.webp" alt="Сменный отчёт: продолжение" width="300"></a>
+</p>
+
+</details>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*
 
