@@ -2,7 +2,7 @@
 
 Еженедельный дайджест новых отзывов о клубах города из 2ГИС. Данные собирает готовый парсер Apify, а воркфлоу забирает результаты, фильтрует свежие отзывы и формирует отчёт.
 
-<a href="./screenshot.png"><img src="./screenshot-iphone-full-chat-telegram-wallpaper.webp" alt="Дайджест отзывов 2ГИС" width="300"></a>
+<a href="./screenshot-iphone-full-chat-telegram-wallpaper.webp"><img src="./screenshot-iphone-full-chat-telegram-wallpaper.webp" alt="Дайджест отзывов 2ГИС" width="300"></a>
 
 *Имена авторов отзывов, адрес и название канала скрыты.*
 

@@ -34,6 +34,8 @@ flowchart LR
   <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
 
+*Нажми на скриншот, чтобы открыть его крупнее.*
+
 *Суммы и фамилии сотрудников на скриншотах скрыты.*
 
 **Что в нём важно для заказчика:**

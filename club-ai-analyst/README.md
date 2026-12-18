@@ -8,7 +8,9 @@
 
 ## Загрузка по зонам и брони
 
-![Фрагменты ответов ИИ-аналитика компьютерного клуба в Telegram; название клуба и значения скрыты](./club-analyst-iphone-website-frame-telegram-wallpaper.webp)
+<p align="center">
+  <a href="./club-analyst-iphone-website-frame-telegram-wallpaper.webp"><img src="./club-analyst-iphone-website-frame-telegram-wallpaper.webp" alt="Фрагменты ответов ИИ-аналитика компьютерного клуба в Telegram; название клуба и значения скрыты" width="300"></a>
+</p>
 
 *Фрагменты ответов на вопросы о загрузке и бронях. Закрытые значения скрыты.*
 
