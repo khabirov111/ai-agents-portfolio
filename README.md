@@ -1,5 +1,7 @@
 # Руслан Хабиров — AI Automation Engineer
 
+![Фирменный баннер RK: Руслан Хабиров · AI Automation Engineer](./assets/rk-banner.webp)
+
 **[Сайт-портфолио: 10 проектов и видео](https://khabirov111.github.io/)**
 
 **ИИ-агенты и автоматизация на n8n · Telegram-боты · RAG · парсинг и интеграции**
