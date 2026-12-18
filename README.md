@@ -29,9 +29,9 @@ flowchart LR
 ```
 
 <p>
-  <a href="./langame-shift-week-digest/screenshot-shift.png"><img src="./langame-shift-week-digest/screenshot-shift-iphone-website-frame.webp" alt="Сменный отчёт" width="300"></a>
-  <a href="./langame-shift-week-digest/screenshot-week.png"><img src="./langame-shift-week-digest/screenshot-week-iphone-website-frame.webp" alt="Дайджест недели" width="300"></a>
-  <a href="./langame-monthly-digest/screenshot-month.png"><img src="./langame-monthly-digest/screenshot-month-iphone-website-frame.webp" alt="Ежемесячный дайджест" width="300"></a>
+  <a href="./langame-shift-week-digest/screenshot-shift.png"><img src="./langame-shift-week-digest/screenshot-shift-iphone-full-chat.webp" alt="Сменный отчёт" width="300"></a>
+  <a href="./langame-shift-week-digest/screenshot-week.png"><img src="./langame-shift-week-digest/screenshot-week-iphone-full-chat.webp" alt="Дайджест недели" width="300"></a>
+  <a href="./langame-monthly-digest/screenshot-month.png"><img src="./langame-monthly-digest/screenshot-month-iphone-full-chat.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*
