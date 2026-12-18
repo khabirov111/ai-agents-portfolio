@@ -3,7 +3,7 @@
 Раз в месяц в Telegram приходит посуточный отчёт Langame (xlsx). Воркфлоу превращает его в аналитический дайджест и **сравнивает с прошлым месяцем**.
 
 <p align="center">
-<a href="./screenshot-month.png"><img src="./screenshot-month-iphone-graphite.webp" alt="Ежемесячный дайджест" width="300"></a>
+<a href="./screenshot-month.png"><img src="./screenshot-month-iphone-website-frame.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
 
 *Суммы на скриншоте скрыты. Показана первая часть сообщения, дальше идут бар, рейтинг напитков, бонусы и блок аналитики.*

@@ -25,8 +25,8 @@ AI-агент в Telegram отвечает на вопросы, использу
 
 ## 📸 Как это выглядит
 <p>
-  <a href="./screenshot-answer.jpg"><img src="./screenshot-answer-iphone-graphite.webp" alt="Ответ ассистента администратору" width="300"></a>
-  <a href="./screenshot-escalation.png"><img src="./screenshot-escalation-iphone-graphite.webp" alt="Эскалация вопроса руководителю с кнопками" width="300"></a>
+  <a href="./screenshot-answer.jpg"><img src="./screenshot-answer-iphone-website-frame.webp" alt="Ответ ассистента администратору" width="300"></a>
+  <a href="./screenshot-escalation.png"><img src="./screenshot-escalation-iphone-website-frame.webp" alt="Эскалация вопроса руководителю с кнопками" width="300"></a>
 </p>
 
 *Слева: ответ администратору со ссылкой на пункт регламента. Справа: вопрос без уверенного ответа уходит руководителю на согласование.*

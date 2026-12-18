@@ -23,9 +23,9 @@
 
 ## 📸 Как это выглядит
 <p>
-  <a href="./screenshot-gost.jpg"><img src="./screenshot-gost-iphone-graphite.webp" alt="Ответ по тексту со ссылкой на источник" width="236"></a>
-  <a href="./screenshot-packaging.jpg"><img src="./screenshot-packaging-iphone-graphite.webp" alt="Разбор фото" width="236"></a>
-  <a href="./screenshot-label.jpg"><img src="./screenshot-label-iphone-graphite.webp" alt="Ответ со ссылкой на страницы документа" width="236"></a>
+  <a href="./screenshot-gost.jpg"><img src="./screenshot-gost-iphone-website-frame.webp" alt="Ответ по тексту со ссылкой на источник" width="236"></a>
+  <a href="./screenshot-packaging.jpg"><img src="./screenshot-packaging-iphone-website-frame.webp" alt="Разбор фото" width="236"></a>
+  <a href="./screenshot-label.jpg"><img src="./screenshot-label-iphone-website-frame.webp" alt="Ответ со ссылкой на страницы документа" width="236"></a>
 </p>
 
 *Нормативный документ в репозиторий не включён: это материал заказчика.*
