@@ -29,7 +29,7 @@ flowchart LR
 ```
 
 <p>
-  <a href="./langame-shift-week-digest/screenshot-shift-iphone-full-chat.webp"><img src="./langame-shift-week-digest/screenshot-shift-iphone-full-chat.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
+  <a href="./langame-shift-week-digest/shift-report-one-green.webp"><img src="./langame-shift-week-digest/shift-report-one-green.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
   <a href="./langame-shift-week-digest/screenshot-week.png"><img src="./langame-shift-week-digest/screenshot-week-iphone-full-chat.webp" alt="Дайджест недели" width="300"></a>
   <a href="./langame-monthly-digest/screenshot-month.png"><img src="./langame-monthly-digest/screenshot-month-iphone-full-chat.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
