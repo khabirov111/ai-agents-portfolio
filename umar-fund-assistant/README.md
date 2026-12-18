@@ -27,7 +27,7 @@
 ## 📸 Как это выглядит
 <p>
   <a href="./screenshot-agent-iphone-website-frame-telegram-wallpaper.webp"><img src="./screenshot-agent-iphone-website-frame-telegram-wallpaper.webp" alt="Диалог с ассистентом" width="300"></a>
-  <a href="./screenshot-reminders-iphone-website-frame-telegram-wallpaper.webp"><img src="./screenshot-reminders-iphone-website-frame-telegram-wallpaper.webp" alt="Напоминания и недельный отчёт" width="300"></a>
+
 </p>
 
 ## 📁 Файлы
