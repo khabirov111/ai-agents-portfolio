@@ -2,7 +2,7 @@
 
 Каждые 12 часов в Telegram приходит новая идея короткого видео для клуба: с хуком, раскадровкой, текстом на экране, звуком, призывом и хэштегами. Идеи привязаны к дате, сезону и праздникам и не повторяются.
 
-<a href="./screenshot.png"><img src="./screenshot-iphone-full-chat.webp" alt="Идея для Reels в Telegram" width="300"></a>
+<a href="./screenshot.png"><img src="./screenshot-iphone-full-chat-telegram-wallpaper.webp" alt="Идея для Reels в Telegram" width="300"></a>
 
 *Название канала скрыто.*
 

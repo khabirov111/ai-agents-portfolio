@@ -2,7 +2,7 @@
 
 Еженедельный дайджест свежих отзывов по нескольким клубам города: мой клуб и конкуренты. Если данных нет или Яндекс отдал капчу, воркфлоу сообщает об этом, а не молчит.
 
-<a href="./screenshot.png"><img src="./screenshot-iphone-full-chat.webp" alt="Дайджест отзывов Яндекс Карт" width="300"></a>
+<a href="./screenshot.png"><img src="./screenshot-iphone-full-chat-telegram-wallpaper.webp" alt="Дайджест отзывов Яндекс Карт" width="300"></a>
 
 *Имена авторов отзывов и название канала скрыты.*
 

@@ -29,9 +29,9 @@ flowchart LR
 ```
 
 <p>
-  <a href="./langame-shift-week-digest/shift-report-one-green.webp"><img src="./langame-shift-week-digest/shift-report-one-green.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
-  <a href="./langame-shift-week-digest/week-report-one-green.webp"><img src="./langame-shift-week-digest/week-report-one-green.webp" alt="Дайджест недели" width="300"></a>
-  <a href="./langame-monthly-digest/month-report-one-green.webp"><img src="./langame-monthly-digest/month-report-one-green.webp" alt="Ежемесячный дайджест" width="300"></a>
+  <a href="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
+  <a href="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp" alt="Дайджест недели" width="300"></a>
+  <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный дайджест" width="300"></a>
 </p>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*

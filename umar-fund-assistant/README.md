@@ -26,8 +26,8 @@
 
 ## 📸 Как это выглядит
 <p>
-  <a href="./screenshot-agent.jpg"><img src="./screenshot-agent-iphone-website-frame.webp" alt="Диалог с ассистентом" width="300"></a>
-  <a href="./screenshot-reminders.jpg"><img src="./screenshot-reminders-iphone-website-frame.webp" alt="Напоминания и недельный отчёт" width="300"></a>
+  <a href="./screenshot-agent.jpg"><img src="./screenshot-agent-iphone-website-frame-telegram-wallpaper.webp" alt="Диалог с ассистентом" width="300"></a>
+  <a href="./screenshot-reminders.jpg"><img src="./screenshot-reminders-iphone-website-frame-telegram-wallpaper.webp" alt="Напоминания и недельный отчёт" width="300"></a>
 </p>
 
 ## 📁 Файлы
