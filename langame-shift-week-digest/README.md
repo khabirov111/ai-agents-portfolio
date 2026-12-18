@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="./shift-report-one-green.webp"><img src="./shift-report-one-green.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
-<a href="./screenshot-week.png"><img src="./screenshot-week-iphone-full-chat.webp" alt="Дайджест недели" width="300"></a>
+<a href="./week-report-one-green.webp"><img src="./week-report-one-green.webp" alt="Дайджест недели" width="300"></a>
 </p>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*
