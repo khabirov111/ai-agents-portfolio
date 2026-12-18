@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="title description">
-  <title id="title">MID AI — схема обработки запроса</title>
+  <title id="title">Личный ИИ-аналитик компьютерного клуба: схема обработки запроса</title>
   <desc id="description">Запрос в Telegram поступает в n8n, где выбираются метрика и период. LANGAME MCP отдаёт данные только для чтения. JavaScript проверяет результат, после чего ответ поступает в Telegram.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#132249"/><stop offset="1" stop-color="#080D1C"/></linearGradient>
@@ -7,7 +7,7 @@
   </defs>
   <rect x="1" y="1" width="1038" height="338" rx="26" fill="url(#bg)" stroke="#304774"/>
   <g font-family="Inter, Arial, sans-serif">
-    <text x="34" y="52" font-size="15" font-weight="700" fill="#8BBCFF" letter-spacing="2">MID AI / АРХИТЕКТУРА</text>
+    <text x="34" y="52" font-size="15" font-weight="700" fill="#8BBCFF" letter-spacing="2">ИИ-АНАЛИТИК КЛУБА / АРХИТЕКТУРА</text>
     <text x="34" y="97" font-size="31" font-weight="700" fill="#F5F8FF">От вопроса до проверенного ответа</text>
     <text x="34" y="130" font-size="15" fill="#C5D1E9">Оперативная аналитика компьютерного клуба без выгрузок Excel</text>
     <g><rect x="34" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#344C79"/><text x="47" y="188" font-size="12" font-weight="700" fill="#8BBCFF">01</text><text x="47" y="218" font-size="18" font-weight="700" fill="#F5F8FF">Telegram</text><text x="47" y="242" font-size="12.5" fill="#C5D1E9">Текст или голос</text><path d="M215 216h13" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
