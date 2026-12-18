@@ -26,4 +26,4 @@ n8n определяет метрику и период. JavaScript провер
 
 **Стек:** n8n, JavaScript, LANGAME MCP, Telegram Bot API, Whisper.
 
-[К списку проектов](../README.md#-все-проекты)
+[К списку проектов](../README.md#проекты-и-задачи-которые-я-решаю)
