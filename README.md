@@ -17,10 +17,11 @@
 Флагманский ассистент в закрытой группе Telegram для владельцев компьютерного клуба. Понимает текстовые и голосовые вопросы и забирает данные напрямую из **LANGAME через MCP в режиме «только чтение»** — без ручных выгрузок Excel. Все расчёты, сортировки и сверки выполняет JavaScript.
 
 <p>
-  <a href="./club-ai-analyst/club-analyst-competitors-wall.webp"><img src="./club-ai-analyst/club-analyst-competitors-wall.webp" alt="Обезличенный пример в iPhone: вопрос в Telegram «Какая загрузка у конкурентов сейчас?» и график 4 компьютерных клубов по последнему замеру, ПК и консоли отдельно" width="320"></a>
+  <a href="./club-ai-analyst/club-analyst-competitors-wall.webp"><img src="./club-ai-analyst/club-analyst-competitors-wall.webp" alt="Обезличенный пример в iPhone: вопрос в Telegram «Какая загрузка у конкурентов сейчас?» и график 4 компьютерных клубов по последнему замеру, ПК и консоли отдельно" width="300"></a>
+  <a href="./club-ai-analyst/club-analyst-bar-wall.webp"><img src="./club-ai-analyst/club-analyst-bar-wall.webp" alt="Обезличенный пример в iPhone: остатки бара и ориентир к закупке по темпу продаж без оформления заказа" width="300"></a>
 </p>
 
-*Обезличенная реконструкция интерфейса Telegram: названия клубов и цифры заменены на условные. Нажми на экран, чтобы открыть крупнее.*
+*Обезличенные реконструкции интерфейса Telegram: названия клубов, остатки и цифры заменены на условные. Нажми на любой экран, чтобы открыть крупнее.*
 
 **Что даёт на практике:**
 - **Загрузка 4 клубов по последнему замеру:** строит график в Telegram и разделяет компьютеры и консоли/TV (текущий срез не подменяет среднее за сутки);
@@ -28,6 +29,8 @@
 - **Показатели администраторов и смен:** сортирует сотрудников по продажам бара с учётом дневных/ночных смен, отработанных часов и среднего чека.
 
 👉 **[Открыть подробный кейс и все 3 экрана (конкуренты, бар, смены) →](./club-ai-analyst/)**
+
+![Схема работы ИИ-аналитика клуба: Telegram → n8n → LANGAME MCP только чтение → JavaScript → Telegram](./club-ai-analyst/architecture.svg)
 
 ---
 
@@ -37,31 +40,20 @@
 
 Отчёт формируется автоматически: вместо ручного сбора и сверки цифр остаётся проверить готовый дайджест в Telegram.
 
-```mermaid
-flowchart LR
-    A["Excel-отчёт Langame<br/>в Telegram-канале"] --> B["Определение типа<br/>смена / неделя / месяц"]
-    B --> C["Парсинг xlsx<br/>по названиям строк"]
-    C --> D["Расчёт в коде<br/>+ сверка итогов"]
-    G[("Google Sheets<br/>прошлый период")] --> D
-    D --> E["Дайджест в Telegram"]
-    D --> G
-```
-
 <p>
   <a href="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
-  <a href="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp" alt="Дайджест недели" width="300"></a>
-  <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный дайджест" width="300"></a>
+  <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный дайджест компьютерного клуба" width="300"></a>
 </p>
 
-*Нажми на скриншот, чтобы открыть его крупнее.*
-
-*Суммы и фамилии сотрудников на скриншотах скрыты.*
+*Нажми на скриншот, чтобы открыть его крупнее. Суммы и фамилии сотрудников на скриншотах скрыты.*
 
 **Что в нём важно для заказчика:**
 - цифры считает **код, а не нейросеть**: результат воспроизводим, без «выдуманных» чисел;
 - итоги **сверяются** по нескольким источникам, при расхождении в сообщении появляется предупреждение;
 - сравнение с прошлым периодом хранится в Google Sheets и переживает перезапуск;
 - повторная отправка файла не создаёт дублей.
+
+![Схема работы отчётности компьютерного клуба: Excel LANGAME → n8n → JavaScript → Google Sheets → Telegram](./assets/club-reports-architecture.svg)
 
 ---
 
