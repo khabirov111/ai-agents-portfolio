@@ -9,9 +9,9 @@
 ## Примеры работы (обезличенные реконструкции)
 
 <p align="center">
-  <a href="./club-analyst-competitors-demo.webp"><img src="./club-analyst-competitors-demo.webp" alt="Обезличенный пример: вопрос в Telegram и график сравнения загрузки 4 компьютерных клубов по последнему замеру, ПК отдельно от консолей" width="250"></a>
-  <a href="./club-analyst-bar-demo.webp"><img src="./club-analyst-bar-demo.webp" alt="Обезличенный пример: остатки бара и ориентир к закупке по темпу продаж без оформления заказа" width="250"></a>
-  <a href="./club-analyst-admins-demo.webp"><img src="./club-analyst-admins-demo.webp" alt="Обезличенный пример: рейтинг администраторов по продажам бара с учётом дневных и ночных смен и длительности" width="250"></a>
+  <a href="./club-analyst-competitors-wall.webp"><img src="./club-analyst-competitors-wall.webp" alt="Обезличенный пример в iPhone: вопрос «Какая загрузка у конкурентов сейчас?» и график сравнения загрузки 4 компьютерных клубов по последнему замеру, ПК и консоли отдельно" width="260"></a>
+  <a href="./club-analyst-bar-wall.webp"><img src="./club-analyst-bar-wall.webp" alt="Обезличенный пример в iPhone: остатки бара и ориентир к закупке по темпу продаж без оформления заказа" width="260"></a>
+  <a href="./club-analyst-admins-wall.webp"><img src="./club-analyst-admins-wall.webp" alt="Обезличенный пример в iPhone: рейтинг администраторов по продажам бара с учётом дневных и ночных смен и длительности" width="260"></a>
 </p>
 
 *Обезличенные реконструкции интерфейса Telegram: названия клубов, имена сотрудников, суммы, остатки и цифры загрузки заменены на условные. Нажми на любой экран, чтобы открыть его крупно.*
