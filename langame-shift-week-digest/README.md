@@ -3,8 +3,9 @@
 Один воркфлоу вместо двух: слушает Telegram-канал, куда Langame присылает Excel-отчёты, определяет тип файла (смена или неделя) и присылает готовый дайджест с динамикой к прошлому периоду.
 
 <p align="center">
-<a href="./shift-report-one-green-telegram-wallpaper.webp"><img src="./shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
-<a href="./week-report-one-green-telegram-wallpaper.webp"><img src="./week-report-one-green-telegram-wallpaper.webp" alt="Дайджест недели" width="300"></a>
+  <a href="./shift-report-one-green-telegram-wallpaper.webp"><img src="./shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт" width="240"></a>
+  <a href="./week-report-one-green-telegram-wallpaper.webp"><img src="./week-report-one-green-telegram-wallpaper.webp" alt="Еженедельный отчёт" width="240"></a>
+  <a href="../langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="../langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный отчёт" width="240"></a>
 </p>
 
 *Суммы и фамилии сотрудников на скриншотах скрыты.*
@@ -13,17 +14,6 @@
 Раньше отчёты по сменам и неделям собирались вручную: открыть Excel, найти нужные строки, посчитать, сравнить с прошлым разом. Нужен был стабильный автомат, которому можно доверять цифры.
 
 ## 🧩 Как работает
-```mermaid
-flowchart TD
-    T["Telegram Trigger<br/>канал Langame"] --> K["Классификация<br/>смена или неделя"]
-    K --> P["Google Sheets<br/>прошлый период"]
-    P --> F["Скачать xlsx"]
-    F --> X["Extract From File"]
-    X --> C["Расчёт и дайджест<br/>(JavaScript)"]
-    C --> S["Telegram: дайджест"]
-    S --> W["Google Sheets<br/>сохранить текущий период"]
-```
-
 1. Файл из канала определяется по имени (`Отчет_по_смене_…` или `Отчет_по_неделе_…`), остальное игнорируется.
 2. Из Google Sheets подтягивается JSON прошлого периода.
 3. Код-нода разбирает xlsx **по названиям строк**, а не по номерам: добавление строки в отчёте Langame не ломает парсер.
@@ -59,3 +49,9 @@ n8n · Telegram Bot API · Extract From File (XLSX) · Google Sheets · JavaScri
 Отдельный сценарий проверяет полноту календарного месяца, считает динамику по неделям и обновляет итоги в Google Sheets по ключу `YYYY-MM`.
 
 [Описание, пример и JavaScript ежемесячного отчёта](../langame-monthly-digest/).
+
+## Схема работы
+
+<p align="center">
+  <img src="./architecture.svg" alt="Автоматизированная отчётность компьютерного клуба — схема работы" width="1040">
+</p>

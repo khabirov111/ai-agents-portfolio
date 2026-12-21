@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="title description">
-  <title id="title">Личный ИИ-аналитик компьютерного клуба: схема обработки запроса</title>
-  <desc id="description">Запрос в Telegram поступает в n8n, где выбираются метрика и период. LANGAME MCP отдаёт данные только для чтения. JavaScript проверяет результат, после чего ответ поступает в Telegram.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#132249"/><stop offset="1" stop-color="#080D1C"/></linearGradient>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#6BA8FF"/></marker>
-  </defs>
-  <rect x="1" y="1" width="1038" height="338" rx="26" fill="url(#bg)" stroke="#304774"/>
-  <g font-family="Inter, Arial, sans-serif">
-    <text x="34" y="52" font-size="15" font-weight="700" fill="#8BBCFF" letter-spacing="2">ИИ-АНАЛИТИК КЛУБА / АРХИТЕКТУРА</text>
-    <text x="34" y="97" font-size="31" font-weight="700" fill="#F5F8FF">От вопроса до проверенного ответа</text>
-    <text x="34" y="130" font-size="15" fill="#C5D1E9">Оперативная аналитика компьютерного клуба без выгрузок Excel</text>
-    <g><rect x="34" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#344C79"/><text x="47" y="188" font-size="12" font-weight="700" fill="#8BBCFF">01</text><text x="47" y="218" font-size="18" font-weight="700" fill="#F5F8FF">Telegram</text><text x="47" y="242" font-size="12.5" fill="#C5D1E9">Текст или голос</text><path d="M215 216h13" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
-    <g><rect x="232" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#344C79"/><text x="245" y="188" font-size="12" font-weight="700" fill="#8BBCFF">02</text><text x="245" y="218" font-size="18" font-weight="700" fill="#F5F8FF">n8n</text><text x="245" y="242" font-size="12.5" fill="#C5D1E9">Метрика и период</text><path d="M413 216h13" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
-    <g><rect x="430" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#72AEFF"/><text x="443" y="188" font-size="12" font-weight="700" fill="#8BBCFF">03</text><text x="443" y="218" font-size="18" font-weight="700" fill="#F5F8FF">LANGAME</text><text x="443" y="242" font-size="12.5" fill="#C5D1E9">MCP · только чтение</text><path d="M611 216h13" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
-    <g><rect x="628" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#344C79"/><text x="641" y="188" font-size="12" font-weight="700" fill="#8BBCFF">04</text><text x="641" y="218" font-size="18" font-weight="700" fill="#F5F8FF">JavaScript</text><text x="641" y="242" font-size="12.5" fill="#C5D1E9">Проверка данных</text><path d="M809 216h13" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
-    <g><rect x="826" y="163" width="180" height="104" rx="14" fill="#101D39" stroke="#344C79"/><text x="839" y="188" font-size="12" font-weight="700" fill="#8BBCFF">05</text><text x="839" y="218" font-size="18" font-weight="700" fill="#F5F8FF">Telegram</text><text x="839" y="242" font-size="12.5" fill="#C5D1E9">Ответ и источник</text></g>
-    <text x="34" y="303" font-size="13" fill="#C5D1E9">Схема работы · без реальных показателей и данных гостей</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="310" viewBox="0 0 1040 310" role="img" aria-labelledby="name">
+<title id="name">Личный ИИ-аналитик компьютерного клуба — схема работы</title>
+<defs><linearGradient id="bg"><stop stop-color="#132249"/><stop offset="1" stop-color="#080D1C"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#6BA8FF"/></marker></defs>
+<rect x="1" y="1" width="1038" height="308" rx="26" fill="url(#bg)" stroke="#304774"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="34" y="54" font-size="15" font-weight="700" fill="#8BBCFF" letter-spacing="2">СХЕМА РАБОТЫ</text>
+<text x="34" y="102" font-size="29" font-weight="700" fill="#F5F8FF">Личный ИИ-аналитик компьютерного клуба</text>
+<g><rect x="34" y="144" width="180" height="114" rx="14" fill="#101D39" stroke="#344C79"/><text x="124" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#8BBCFF">01</text><text x="124" y="207" text-anchor="middle" font-size="17" font-weight="700" fill="#F5F8FF">Telegram</text><text x="124" y="232" text-anchor="middle" font-size="13" fill="#C5D1E9">Вопрос владельца</text><path d="M216 201h12" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
+<g><rect x="232" y="144" width="180" height="114" rx="14" fill="#101D39" stroke="#344C79"/><text x="322" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#8BBCFF">02</text><text x="322" y="207" text-anchor="middle" font-size="17" font-weight="700" fill="#F5F8FF">n8n</text><text x="322" y="232" text-anchor="middle" font-size="13" fill="#C5D1E9">Метрика и период</text><path d="M414 201h12" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
+<g><rect x="430" y="144" width="180" height="114" rx="14" fill="#101D39" stroke="#72AEFF"/><text x="520" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#8BBCFF">03</text><text x="520" y="207" text-anchor="middle" font-size="17" font-weight="700" fill="#F5F8FF">LANGAME MCP</text><text x="520" y="232" text-anchor="middle" font-size="13" fill="#C5D1E9">Только чтение</text><path d="M612 201h12" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
+<g><rect x="628" y="144" width="180" height="114" rx="14" fill="#101D39" stroke="#344C79"/><text x="718" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#8BBCFF">04</text><text x="718" y="207" text-anchor="middle" font-size="17" font-weight="700" fill="#F5F8FF">JavaScript</text><text x="718" y="232" text-anchor="middle" font-size="13" fill="#C5D1E9">Расчёт и сверка</text><path d="M810 201h12" stroke="#6BA8FF" stroke-width="1.5" marker-end="url(#arrow)"/></g>
+<g><rect x="826" y="144" width="180" height="114" rx="14" fill="#101D39" stroke="#344C79"/><text x="916" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#8BBCFF">05</text><text x="916" y="207" text-anchor="middle" font-size="17" font-weight="700" fill="#F5F8FF">Telegram</text><text x="916" y="232" text-anchor="middle" font-size="13" fill="#C5D1E9">Ответ и график</text></g>
+</g>
 </svg>

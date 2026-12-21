@@ -43,3 +43,9 @@
 ## 📁 Файлы
 - `agent-workflow.json`: workflow диалогового агента.
 - `reminders-workflow.json`: workflow напоминаний.
+
+## Схема работы
+
+<p align="center">
+  <img src="./architecture.svg" alt="AI-ассистент мастера маникюра  — схема работы" width="1040">
+</p>

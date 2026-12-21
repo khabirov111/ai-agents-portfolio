@@ -16,9 +16,10 @@
 
 Флагманский ассистент в закрытой группе Telegram для владельцев компьютерного клуба. Понимает текстовые и голосовые вопросы и забирает данные напрямую из **LANGAME через MCP в режиме «только чтение»** — без ручных выгрузок Excel. Все расчёты, сортировки и сверки выполняет JavaScript.
 
-<p>
-  <a href="./club-ai-analyst/club-analyst-competitors-wall.webp"><img src="./club-ai-analyst/club-analyst-competitors-wall.webp" alt="Обезличенный пример в iPhone: вопрос в Telegram «Какая загрузка у конкурентов сейчас?» и график 4 компьютерных клубов по последнему замеру, ПК и консоли отдельно" width="300"></a>
-  <a href="./club-ai-analyst/club-analyst-bar-wall.webp"><img src="./club-ai-analyst/club-analyst-bar-wall.webp" alt="Обезличенный пример в iPhone: остатки бара и ориентир к закупке по темпу продаж без оформления заказа" width="300"></a>
+<p align="center">
+  <a href="./club-ai-analyst/club-analyst-competitors-wall.webp"><img src="./club-ai-analyst/club-analyst-competitors-wall.webp" alt="Загрузка конкурентов" width="240"></a>
+  <a href="./club-ai-analyst/club-analyst-bar-wall.webp"><img src="./club-ai-analyst/club-analyst-bar-wall.webp" alt="Бар и закупки" width="240"></a>
+  <a href="./club-ai-analyst/club-analyst-admins-wall.webp"><img src="./club-ai-analyst/club-analyst-admins-wall.webp" alt="Показатели администраторов" width="240"></a>
 </p>
 
 *Обезличенные реконструкции интерфейса Telegram: названия клубов, остатки и цифры заменены на условные. Нажми на любой экран, чтобы открыть крупнее.*
@@ -38,9 +39,10 @@
 
 Отчёт формируется автоматически: вместо ручного сбора и сверки цифр остаётся проверить готовый дайджест в Telegram.
 
-<p>
-  <a href="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт компьютерного клуба" width="300"></a>
-  <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный дайджест компьютерного клуба" width="300"></a>
+<p align="center">
+  <a href="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/shift-report-one-green-telegram-wallpaper.webp" alt="Сменный отчёт" width="240"></a>
+  <a href="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp"><img src="./langame-shift-week-digest/week-report-one-green-telegram-wallpaper.webp" alt="Еженедельный отчёт" width="240"></a>
+  <a href="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp"><img src="./langame-monthly-digest/month-report-one-green-telegram-wallpaper.webp" alt="Ежемесячный отчёт" width="240"></a>
 </p>
 
 *Нажми на скриншот, чтобы открыть его крупнее. Суммы и фамилии сотрудников на скриншотах скрыты.*

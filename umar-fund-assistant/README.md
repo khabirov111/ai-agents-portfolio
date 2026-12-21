@@ -34,3 +34,9 @@
 ## 📁 Файлы
 - `main-agent.json`: основной workflow диалогового ассистента.
 - `reminders.json`: workflow ежедневных и еженедельных напоминаний.
+
+## Схема работы
+
+<p align="center">
+  <img src="./architecture.svg" alt="AI-ассистент руководителя благотворительного фонда (Umar Fund Assistant) — схема работы" width="1040">
+</p>
